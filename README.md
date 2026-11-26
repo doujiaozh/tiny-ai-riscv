@@ -76,3 +76,7 @@ make CC=riscv64-unknown-elf-gcc CFLAGS="-std=c99 -O2 -march=rv32imac -mabi=ilp32
   前四个是编译器内置头，`stdio.h` 仅用于测试打印，裸机部署时可移除。
 - **行主序存储**：N 维张量以一维 `float[]` 存储，索引映射兼容 NumPy 约定。
 - **可移植性**：`int`/`float` 基础类型，无指针技巧、无位运算 hack、无平台 API。
+
+## License
+
+Released under the MIT license. See LICENSE for details.
